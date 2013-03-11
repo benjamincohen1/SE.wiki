@@ -13,3 +13,8 @@ We have a pretty cool test page.  Add your name:
 * tjf1043@rit.edu
 * Requirements Coordinator
 * 845-389-605
+
+### Eric Mazer
+* ewm6182@rit.edu
+* Team Manager
+* 973-714-9119
