@@ -20,7 +20,7 @@ We have a pretty cool test page.  Add your name:
 * 973-714-9119
 * skype: parc1122
 
-## Jack Lawrence
+### Jack Lawrence
 * jhl1093@rit.edu
 * Configuration/QA Coordinator
 * 216-272-4631
