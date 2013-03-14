@@ -30,6 +30,7 @@ _Read the instructions below and fill in the table. Delete all the blue text bef
 _(This is a numbered list of user stories that are the features of the system to be implemented.  Each user story is an operation that the user can perform on/with the system.  For each user story, provide a fairly detailed description so you know what to build and so you can write a test case to demonstrate that your system provides that feature.  For each user story, you will identify (during release planning) the release in which it will be implemented: R1, R2 or R3.  Typically, your system will have 10-20 stories or features, but feel free to add more table rows if you decide to use finer-grain stories)._
 
 No.	User Story Name	Description	Release
+***
 1.				
 2.				
 3.				
