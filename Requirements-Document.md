@@ -46,15 +46,15 @@ No.	User Story Name	Description	Release
 
 ## Use case diagram
 
-Read the instructions below and fill in the table. Delete all the blue text before adding this to your repository or turning it in to your instructor.
-Draw the UML use case context diagram for the system. Make sure the use cases shown in the diagram correspond to the user stories described in the previous section. 
+_Read the instructions below and fill in the table. Delete all the blue text before adding this to your repository or turning it in to your instructor._
+_Draw the UML use case context diagram for the system. Make sure the use cases shown in the diagram correspond to the user stories described in the previous section. _
 
 INSERT IMAGE HERE, BOYS
 
 
 ## Use case description
 
-Delete all the blue text and fill-in the template before adding this to your repository or turning it in to your instructor. NOTE: In order to avoid confusion, it is STRONGLY encouraged to complete all use cases prior to implementation.
+_Delete all the blue text and fill-in the template before adding this to your repository or turning it in to your instructor. NOTE: In order to avoid confusion, it is STRONGLY encouraged to complete all use cases prior to implementation._
 
 * **Use Case Number:**	UC-XX (Replace XX with a number)
 * **Use Case Name:**	Enter the name of Use Case
