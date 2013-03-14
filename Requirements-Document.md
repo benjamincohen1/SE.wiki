@@ -52,11 +52,11 @@ INSERT IMAGE HERE, BOYS
 
 Delete all the blue text and fill-in the template before adding this to your repository or turning it in to your instructor. NOTE: In order to avoid confusion, it is STRONGLY encouraged to complete all use cases prior to implementation.
 
-Use Case Number:	UC-XX (Replace XX with a number)
-Use Case Name:	Enter the name of Use Case
-Overview:	Describe the purpose of the Use Case and give a 1-2 line description. This could be the same as the description provided for the user story.
-Actor(s):	List all actors that participate in this Use Case. 
-Pre condition(s):	Enter the condition that must be true when the main flow is completed.
-Scenario Flow:	Main (success) Flow: Steps should be numbered. 
-	Alternate Flows: Include the post condition for each alternate flow if different from the main flow. 
-Post Condition:	Enter the condition that must be true when the main flow is completed. 
+* **Use Case Number:**	UC-XX (Replace XX with a number)
+* **Use Case Name:**	Enter the name of Use Case
+* **Overview:**	Describe the purpose of the Use Case and give a 1-2 line description. This could be the same as the description provided for the user story.
+* **Actor(s):**	List all actors that participate in this Use Case. 
+* **Pre condition(s):**	Enter the condition that must be true when the main flow is completed.
+* **Scenario Flow:**	Main (success) Flow: Steps should be numbered. 
+	*  Alternate Flows: Include the post condition for each alternate flow if different from the main flow. 
+* **Post Condition:**	Enter the condition that must be true when the main flow is completed. 
