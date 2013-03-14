@@ -2,6 +2,8 @@ Welcome to the SE wiki!
 
 [Contact Info](https://github.com/benjamincohen1/SE/wiki/Contact-Info)
 
+[Activity Tracker](https://github.com/benjamincohen1/SE/wiki/Activity-Tracker)
+
 Status Reports
-* [Week 1](https://github.com/benjamincohen1/SE/wiki/SR1)
-* [Risks](https://github.com/benjamincohen1/SE/wiki/RI1)
+* [Week 1](https://github.com/benjamincohen1/SE/wiki/Week-1-Risks)
+* [Risks](https://github.com/benjamincohen1/SE/wiki/Week-1-Status-Report)
