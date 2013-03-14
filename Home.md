@@ -4,3 +4,4 @@ Welcome to the SE wiki!
 
 Status Reports
 * [Week 1](https://github.com/benjamincohen1/SE/wiki/SR1)
+* [Risks](https://github.com/benjamincohen1/SE/wiki/RI1)
