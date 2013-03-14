@@ -1,6 +1,6 @@
 ## Product Requirements
 ***
-****Team:****	Something Mexican Food
+**Team:**	Something Mexican Food
 
 Note: this is a “living document”, meaning its content will change with the implementation of the project. Use it to capture key project requirements and make sure that your product features match the requirements exactly – if you wish to add any features, they must be added first to the requirements.  The requirements document, and all changes to it, must be approved by the customer (instructor).
 Remove this text and the descriptive paragraphs in each section stating what to do before you add this to your repository or turn it in to your instructor.
