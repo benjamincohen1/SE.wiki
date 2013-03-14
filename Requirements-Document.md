@@ -25,8 +25,9 @@ _Replace this text and the instructions below with your statement in black._
 _(1 or more lines identifying the system requirements for your solution.  If you require particular languages and libraries, list them as well)._
  
 ## Feature requirements (user stories)
-Read the instructions below and fill in the table. Delete all the blue text before adding this to your repository or turning it in to your instructor.
-(This is a numbered list of user stories that are the features of the system to be implemented.  Each user story is an operation that the user can perform on/with the system.  For each user story, provide a fairly detailed description so you know what to build and so you can write a test case to demonstrate that your system provides that feature.  For each user story, you will identify (during release planning) the release in which it will be implemented: R1, R2 or R3.  Typically, your system will have 10-20 stories or features, but feel free to add more table rows if you decide to use finer-grain stories).
+
+_Read the instructions below and fill in the table. Delete all the blue text before adding this to your repository or turning it in to your instructor._
+_(This is a numbered list of user stories that are the features of the system to be implemented.  Each user story is an operation that the user can perform on/with the system.  For each user story, provide a fairly detailed description so you know what to build and so you can write a test case to demonstrate that your system provides that feature.  For each user story, you will identify (during release planning) the release in which it will be implemented: R1, R2 or R3.  Typically, your system will have 10-20 stories or features, but feel free to add more table rows if you decide to use finer-grain stories)._
 
 No.	User Story Name	Description	Release
 1.				
@@ -47,7 +48,7 @@ No.	User Story Name	Description	Release
 ## Use case diagram
 
 _Read the instructions below and fill in the table. Delete all the blue text before adding this to your repository or turning it in to your instructor._
-_Draw the UML use case context diagram for the system. Make sure the use cases shown in the diagram correspond to the user stories described in the previous section. _
+_Draw the UML use case context diagram for the system. Make sure the use cases shown in the diagram correspond to the user stories described in the previous section._
 
 INSERT IMAGE HERE, BOYS
 
