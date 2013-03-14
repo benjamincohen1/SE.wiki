@@ -2,23 +2,27 @@
 ***
 **Team:**	Something Mexican Food
 
-Note: this is a “living document”, meaning its content will change with the implementation of the project. Use it to capture key project requirements and make sure that your product features match the requirements exactly – if you wish to add any features, they must be added first to the requirements.  The requirements document, and all changes to it, must be approved by the customer (instructor).
-Remove this text and the descriptive paragraphs in each section stating what to do before you add this to your repository or turn it in to your instructor.
+_Note: this is a “living document”, meaning its content will change with the implementation of the project. Use it to capture key project requirements and make sure that your product features match the requirements exactly – if you wish to add any features, they must be added first to the requirements.  The requirements document, and all changes to it, must be approved by the customer (instructor)._
+_Remove this text and the descriptive paragraphs in each section stating what to do before you add this to your repository or turn it in to your instructor._
 
 ## Brief problem statement 
-Replace this text and the instructions below with your statement in black.
-(2-5 lines describing the problem being addressed.  Note that even if you are simply restating what is already in the needs document, you must rephrase it in your words.  This gives an opportunity for the customer to identify and provide feedback on differences in interpretation, if any).
-Stakeholders 
+_Replace this text and the instructions below with your statement in black._
+_(2-5 lines describing the problem being addressed.  Note that even if you are simply restating what is already in the needs document, you must rephrase it in your words.  This gives an opportunity for the customer to identify and provide feedback on differences in interpretation, if any)._
 
-Replace this text and the instructions below with your list in black. 
-List the stakeholders for your project. Recall these are people who have a vested interest in seeing this project succeed and whom you would rely on to understand the domain and what is expected. These may map to primary or secondary actors later on in your modeling.
-Users profile
-Replace this text and the instructions below with your statement in black.
-(Identify who will be using the system, in what mode, and their profile in terms of familiarity with using computers and such software.  If taking material from needs document, then rephrase in your words).
-System requirements
+##Stakeholders 
 
-Replace this text and the instructions below with your statement in black.
-(1 or more lines identifying the system requirements for your solution.  If you require particular languages and libraries, list them as well).
+_Replace this text and the instructions below with your list in black. _
+_List the stakeholders for your project. Recall these are people who have a vested interest in seeing this project succeed and whom you would rely on to understand the domain and what is expected. These may map to primary or secondary actors later on in your modeling._
+
+## Users profile
+
+_Replace this text and the instructions below with your statement in black._
+_(Identify who will be using the system, in what mode, and their profile in terms of familiarity with using computers and such software.  If taking material from needs document, then rephrase in your words)._
+
+## System requirements
+
+_Replace this text and the instructions below with your statement in black._
+_(1 or more lines identifying the system requirements for your solution.  If you require particular languages and libraries, list them as well)._
  
 ## Feature requirements (user stories)
 Read the instructions below and fill in the table. Delete all the blue text before adding this to your repository or turning it in to your instructor.
