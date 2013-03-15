@@ -2,22 +2,24 @@
 ***
 **Team:**	Something Mexican Food
 
-_Note: this is a “living document”, meaning its content will change with the implementation of the project. Use it to capture key project requirements and make sure that your product features match the requirements exactly – if you wish to add any features, they must be added first to the requirements.  The requirements document, and all changes to it, must be approved by the customer (instructor)._
-_Remove this text and the descriptive paragraphs in each section stating what to do before you add this to your repository or turn it in to your instructor._
-
 ## Brief problem statement 
-_Replace this text and the instructions below with your statement in black._
-_(2-5 lines describing the problem being addressed.  Note that even if you are simply restating what is already in the needs document, you must rephrase it in your words.  This gives an opportunity for the customer to identify and provide feedback on differences in interpretation, if any)._
+
+The objective of this project is to create a new vending machine system that will allow for easier operation, management, and data analysis of the machines, products, etc. Three applications will be constructed to allow for better use from the standpoints of the customer, restocking employees, as well as the management and/or owners. The customer-side application will allow for easier access to purchasable goods from the vending machine itself, and provide a clear and accessible method of product sales. The restocking-side application will relieve some unnecessary work from restocking employees, by keeping track of inventory (how much of a product remains, expired/recalled products, etc.), and remove some of the extraneous busywork associated with restocking. The management-side application will allow for owners and managers to view sales data and analytics from each of the operational machines, and allow them to rearrange and determine what should be sold in each machine, and relay any changes to the restocking employee. 
 
 ##Stakeholders 
-
-_Replace this text and the instructions below with your list in black. _
-_List the stakeholders for your project. Recall these are people who have a vested interest in seeing this project succeed and whom you would rely on to understand the domain and what is expected. These may map to primary or secondary actors later on in your modeling._
+* Customers.
+* Company owners specializing in vending goods.
+* Product distributors (Frito-Lay, Herr's, etc.)
 
 ## Users profile
-
-_Replace this text and the instructions below with your statement in black._
-_(Identify who will be using the system, in what mode, and their profile in terms of familiarity with using computers and such software.  If taking material from needs document, then rephrase in your words)._
+* Customers will be using the system, from within the Customer Application. 
+  * All customers should be assumed to have little to no knowledge of any computer system (Toddler level)
+  * Customer should only be aware of basic vending machine operation (Press button, enter payment, recieve food)
+* Restocking employees will be using the system, from within the Restocking Application.
+  * Employees using the system should be assumed to have fair knowledge of everyday electronics (mobile devices, home computers, basic applications. Teenager level.)
+  * Employee must be able to navigate any menus within the application, but not be forced to understand any extreme/unclear design choices.
+* Managers/Owners will be using the system through the Management Application.
+  * Users should have more specialized knowledge of the system, and be able to navigate through the management interface with a higher degree of understanding.
 
 ## System requirements
 
