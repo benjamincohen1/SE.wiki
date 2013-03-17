@@ -23,30 +23,22 @@ The objective of this project is to create a new vending machine system that wil
 
 ## System requirements
 
-_Replace this text and the instructions below with your statement in black._
-_(1 or more lines identifying the system requirements for your solution.  If you require particular languages and libraries, list them as well)._
- 
-## Feature requirements (user stories)
+Three applications, written in Java, must be constructed in order to provide services to the customers, managers, and restocking employees of the vending machine company. A terminal-based version must be constructed by Release 1. In addition, using JFrame, a GUI must be constructed by Release 2. 
 
-_Read the instructions below and fill in the table. Delete all the blue text before adding this to your repository or turning it in to your instructor._
-_(This is a numbered list of user stories that are the features of the system to be implemented.  Each user story is an operation that the user can perform on/with the system.  For each user story, provide a fairly detailed description so you know what to build and so you can write a test case to demonstrate that your system provides that feature.  For each user story, you will identify (during release planning) the release in which it will be implemented: R1, R2 or R3.  Typically, your system will have 10-20 stories or features, but feel free to add more table rows if you decide to use finer-grain stories)._
+## Feature requirements (user stories)
 
 No.	User Story Name	Description	Release
 ***
-1.				
-2.				
-3.				
-4.				
-5.				
-6.				
-7.				
-8.				
-9.				
-10.				
-11.				
-12.				
-13.				
-14.				
+1. _CustomerPayment_: As a customer, I want to make purchase several items, with one single transaction. (R1)				
+2. _CustomerGUI_: As a customer, I want to be able to use an easy-to-navigate GUI. (R2)					
+3. _RestockerMarketing_: As a restocker, I wish to only have to restock as the app tells me, no marketing decisions made by me on the spot. (R1)		
+4. _RestockerExpired_:	As a restocker, I wish to know exactly what in the machine has expired or been recalled, in order to clearly indicate what must be removed. (R1)			
+5. _RestockerInventory_: As a restocker, I wish to know exactly how much of a product is left in the machine, and now much must be restocked, due to recalls, expiration, or simply being purchased. (R1)				
+6. _ManagerData_: As a manager, I want to be able to view real-time analytics from each machine, that shows the sales information from that location. (R1)			
+7. _ManagerItemPlacement_: As a manager, I want to be able to move items in the machine, to sell more of an item that might not be selling as well. (R1)				
+8. _ManagerMothership_: As a manager, I want to be able to do this all through a remote PC terminal at the office. (R1)				
+9. _ManagerReport_: As a manager, I want to view full sales reports of any and all sales at any machine. (R1)			
+10. _ManagerAutomove_: As a manager, in addition to manual placement, I wish to be able to have placements changed for me, depending on current item sales. (R2)							
 
 ## Use case diagram
 
