@@ -45,7 +45,7 @@ No.	User Story Name	Description	Release
 _Read the instructions below and fill in the table. Delete all the blue text before adding this to your repository or turning it in to your instructor._
 _Draw the UML use case context diagram for the system. Make sure the use cases shown in the diagram correspond to the user stories described in the previous section._
 
-INSERT IMAGE HERE, BOYS
+![UML](http://i.imgur.com/Fk0NC6T.png)
 
 
 ## Use case description
