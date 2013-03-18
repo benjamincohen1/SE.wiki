@@ -35,8 +35,8 @@ Three applications, written in Java, must be constructed in order to provide ser
 | 2   | _CustomerGUI_   | As a customer, I want to be able to use an easy-to-navigate GUI. | R2 |
 | 3   | _RestockerMarketing_ | As a restocker, I wish to only have to restock as the app tells me, no marketing decisions made by me on the spot. | R2 |
 | 4   | _RestockerExpired_ | As a restocker, I wish to know exactly what in the machine has expired or been recalled, in order to clearly indicate what must be removed. | R1 |
-| 5   | _RestockerInventory_ | As a restocker, I wish to know exactly how much of a product is left in the machine, and now much must be restocked, due to recalls, expiration, or simply being purchased. | R1 |
-| 6   | _ManagerData_        | As a manager, I want to be able to view real-time analytics from each machine, that shows the sales information from that location. | R1 |
+| 5   | _RestockerInventory_ | As a restocker, I wish to know exactly how much of a product is left in the machine, and now much must be restocked, due to recalls, expiration, or simply being purchased. | R1 |     
+| 6   | _ManagerData_        | As a manager, I want to be able to view real-time analytics from each machine, that shows the sales information from that location. | R1 |    
 ***
 | 7   | _ManagerItemPlacement_ | As a manager, I want to be able to move items in the machine, to sell more of an item that might not be selling as well. | R1 | 		
 | 8   | _ManagerMothership_ | As a manager, I want to be able to do this all through a remote PC terminal at the office. | R1 |
