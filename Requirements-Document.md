@@ -60,3 +60,26 @@ _Delete all the blue text and fill-in the template before adding this to your re
 * **Scenario Flow:**	Main (success) Flow: Steps should be numbered. 
 	*  Alternate Flows: Include the post condition for each alternate flow if different from the main flow. 
 * **Post Condition:**	Enter the condition that must be true when the main flow is completed. 
+
+* **Use Case Number:** UC-01
+* **Use Case Name:** CustomerPayment
+* **Overview:** The customer wishes to be able to purchase multiple items in one, single checkout action.
+* **Actors:** Customer.
+* **Pre-Conditions:**
+  * Machine must be stocked with at least one purchasable, non-perished/non-recalled item.
+* **Scenario Flow:** Main Flow:
+  1. Customer approaches machine.
+  2. Customer selects one or more items he/she wishes to purchase.
+  3. Upon selecting all items, customer presses "Check Out" button.
+  4. Machine displays how much money is due.
+  5. Customer pays (assuming exact payment)
+  6. Machine dispenses goods.
+  7. Machine resets, ready for next customer.
+  * Alternate Flows: 
+    * Customer wishes to cancel entire purchase.
+    * Customer wishes to cancel only parts of purchase.
+    * Selected item is not available for purchase (Out of stock, expired, recalled)
+* **Post-Condition:**
+  * All goods dispensed.
+  * Machine records sales on internal sales tracker.
+  * Machine returns to main purchasing GUI for next customer.
