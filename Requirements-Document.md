@@ -70,4 +70,5 @@ _Draw the UML use case context diagram for the system. Make sure the use cases s
   * All goods dispensed.
   * Machine records sales on internal sales tracker.
   * Machine returns to main purchasing GUI for next customer
+
 ***
