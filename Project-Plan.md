@@ -1,5 +1,7 @@
-Project Plan
-Team	<Your Team’s Account and Name in Black>
+**Project Plan**
+
+**Team**	<Your Team’s Account and Name in Black>
+
 Note: this is a “living document”, meaning its content will change with the implementation of the project. Use it to plan the project to ensure on time delivery of each project deliverable..
 Remove this text and the descriptive paragraphs in each section stating what to do before you add this to your repository or turn it in to your instructor.
 Brief problem statement 
