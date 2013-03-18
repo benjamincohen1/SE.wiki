@@ -72,3 +72,24 @@ _Draw the UML use case context diagram for the system. Make sure the use cases s
   * Machine returns to main purchasing GUI for next customer
 
 ***
+
+* **Use Case Number:** UC-02
+* **Use Case Name:** RestockerInventory
+* **Overview:** The restocking employee wishes to know exactly what must be removed and placed within the machine, and where in the machine to place it. Employee should not be forced to make any marketing decisions on the spot.
+* **Actors:** Restocking Employee.
+* **Pre-Conditions:**  * Machine should not be fully restocked. Machine should have at least one item missing, recalled, or expired, although it would be more appropriate to have multiple instances of missing items.
+* **Scenario Flow:** Main Flow: 
+1. Employee checks application, learns what must be removed from machine, and in what quantity.
+2. Employee checks application, learns what must be added to the machine, and in what quantity.
+3. Employee obtains new product from truck.
+4. Employee opens machine, setting machine into RESTOCK mode.
+5. Employee removes and replaces product, as outlined by application.
+6. Employee closes machine.
+7. Employee resets machine to CUSTOMER mode.
+* Alternate Flows: 
+* **Post-Condition:**
+  * All goods in machine are fully stocked, non-expired, etc.
+  * No expired or recalled goods are left remaining in the machine.
+  * Machine returns to main purchasing GUI for next customer
+
+***
