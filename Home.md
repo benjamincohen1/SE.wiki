@@ -7,5 +7,5 @@ Welcome to the SE wiki!
 [Requirements Document](https://github.com/benjamincohen1/SE/wiki/Requirements-Document)
 
 Status Reports
-* [Week 1](https://github.com/benjamincohen1/SE/wiki/Week-1-Risks)
-* [Risks](https://github.com/benjamincohen1/SE/wiki/Week-1-Status-Report)
+* [Week 1](https://github.com/benjamincohen1/SE/wiki/Week-1-Status-Report)
+* [Risks](https://github.com/benjamincohen1/SE/wiki/Week-1-Risks)
