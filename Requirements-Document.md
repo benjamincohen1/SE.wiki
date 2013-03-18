@@ -1,6 +1,6 @@
 ## Product Requirements
 ***
-**Team:**	your teams account and name in black
+**Team:**	[your teams account and name in black]
 
 ## Brief problem statement 
 
