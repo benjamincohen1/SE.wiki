@@ -1,6 +1,6 @@
 ## Product Requirements
 ***
-**Team:**	Something Mexican Food
+**Team:**	Chalupas
 
 ## Brief problem statement 
 
