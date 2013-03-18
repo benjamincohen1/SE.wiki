@@ -1,6 +1,6 @@
 ## Product Requirements
 ***
-**Team:**	Chalupas
+**Team:**	<your teams account and name in black>
 
 ## Brief problem statement 
 
