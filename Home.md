@@ -12,3 +12,4 @@ Status Reports
   * [Risks](https://github.com/benjamincohen1/SE/wiki/Week-1-Risks)
 * Week 2
   * [Week 2](https://github.com/benjamincohen1/SE/wiki/Week-2-Status-Report)
+  * [Risks](https://github.com/benjamincohen1/SE/wiki/Week-2-Risks)
