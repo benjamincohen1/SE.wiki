@@ -11,6 +11,9 @@ Welcome to the SE wiki!
 [Test Planner/Tracker](https://docs.google.com/a/g.rit.edu/file/d/0BzYrMchVWX4pMS05ZWI3VVdOUU0/edit?usp=sharing)
 
 Status Reports
+* Week 3
+  * [Week 3](https://github.com/benjamincohen1/SE/wiki/Week-3-Status-Report)
+  * [Risks](https://github.com/benjamincohen1/SE/wiki/Week-3-Risks)
 * Week 2
   * [Week 2](https://github.com/benjamincohen1/SE/wiki/Week-2-Status-Report)
   * [Risks](https://github.com/benjamincohen1/SE/wiki/Week-2-Risks)
