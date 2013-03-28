@@ -6,7 +6,7 @@ Welcome to the SE wiki!
 
 [Requirements Document](https://github.com/benjamincohen1/SE/wiki/Requirements-Document)
 
-[Design Document](https://docs.google.com/a/g.rit.edu/document/d/1dY1dmNhgJMAboAy19akABDL-313QwAt-GuYBguYzEg0/edit?usp=sharing)
+[Design Document](https://docs.google.com/a/g.rit.edu/document/d/1Ox6or9pPul1nln_ONLPTeYXCRzUXtesBX6xHCP4QZSA/edit?usp=sharing)
 
 [Test Planner/Tracker](https://docs.google.com/a/g.rit.edu/spreadsheet/ccc?key=0AjYrMchVWX4pdG5lOXhSQkdScy1UVVNLU0ZLQkN6dkE&usp=sharing)
 
