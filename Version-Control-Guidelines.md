@@ -1,5 +1,5 @@
 ## SVN Repository Information
-`svn+ssh//<rit username>@linus.se.rit.edu/home/teams/361/s361-02a/svn`
+`svn+ssh://<rit username>@linus.se.rit.edu/home/teams/361/s361-02a/svn`
 
 ## SVN Guidelines
 **Above all else: If something fucks up with a merge and it clobbers the repository and you're not sure what to do, don't commit your code back to SVN. Shoot Jack or Ben an email and we'll take care of it.**
