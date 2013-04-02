@@ -11,6 +11,9 @@ Welcome to the SE wiki!
 [Test Planner/Tracker](https://docs.google.com/a/g.rit.edu/spreadsheet/ccc?key=0AjYrMchVWX4pdG5lOXhSQkdScy1UVVNLU0ZLQkN6dkE&usp=sharing)
 
 Status Reports
+
+Status Reports for Weeks 4 onwards will be written in this Google Document, to allow submission in dropboxes.
+[Status Updates and Risks](https://docs.google.com/a/g.rit.edu/document/d/14Pa74rW3IQeGeHtHfraGvkV0q9XAFGFb-z1srB4NRX0/edit?usp=sharing)
 * Week 3
   * [Week 3](https://github.com/benjamincohen1/SE/wiki/Week-3-Status-Report)
   * [Risks](https://github.com/benjamincohen1/SE/wiki/Week-3-Risks)
